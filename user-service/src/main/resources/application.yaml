@@ -1,0 +1,16 @@
+server:
+  port: 8081
+spring:
+  application:
+    name:
+      user-service
+  datasource:
+    url: jdbc:postgresql://localhost:5433/korzun_db
+    username: postgres
+    password: postgres
+  jpa:
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: update
